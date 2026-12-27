@@ -2,8 +2,7 @@
 
 This is a standalone HTML5/JavaScript build of Friday Night Funkin'. The
 browser entry point is [`index.html`](./index.html); its JavaScript bundle and
-original game assets are copied into this workspace, so the page does not load
-files from `Funkin/`.
+original game assets are copied into this repo.
 
 Run it from this directory over HTTP:
 
